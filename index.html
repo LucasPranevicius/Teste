@@ -13,6 +13,14 @@
 </head>
 <body>
 
+<div class="watermark">
+  <span>PROJETO EM VALIDAÇÃO — VERSÃO DE TESTES</span>
+  <span>PROJETO EM VALIDAÇÃO — VERSÃO DE TESTES</span>
+  <span>PROJETO EM VALIDAÇÃO — VERSÃO DE TESTES</span>
+</div>
+
+
+
   <header class="header">
     <div class="container header-content">
       <a href="#" class="logo">
@@ -201,6 +209,22 @@
       <path d="M11.99 2C6.476 2 2 6.476 2 11.99c0 1.949.538 3.764 1.472 5.32L2 22l4.81-1.452A9.934 9.934 0 0011.99 22C17.514 22 22 17.514 22 11.99 22 6.476 17.514 2 11.99 2zm0 17.883a7.939 7.939 0 01-4.073-1.124l-.291-.173-3.022.913.928-2.95-.19-.303a7.945 7.945 0 01-1.219-4.246C4.123 7.59 7.59 4.123 11.99 4.123c2.128 0 4.126.829 5.63 2.334A7.917 7.917 0 0119.857 12c0 4.4-3.467 7.883-7.867 7.883z"/>
     </svg>
   </a>
+
+
+
+
+
+<script>
+  // Bloqueia clique direito
+  document.addEventListener('contextmenu', event => event.preventDefault());
+
+  // Bloqueia atalhos de inspeção (F12, Ctrl+Shift+I, Ctrl+Shift+J, Ctrl+U)
+  document.onkeydown = function(e) {
+    if (e.keyCode == 123) return false; // F12
+    if (e.ctrlKey && e.shiftKey && (e.keyCode == 73 || e.keyCode == 74)) return false; // Ctrl+Shift+I/J
+    if (e.ctrlKey && e.keyCode == 85) return false; // Ctrl+U (Ver código fonte)
+  };
+</script>
 
 </body>
 </html>
